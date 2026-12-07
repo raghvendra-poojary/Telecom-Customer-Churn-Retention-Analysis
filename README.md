@@ -56,7 +56,7 @@ The Summary page shows 27.0% after rounding the 26.99% snapshot churn rate to on
 
 ## Business report
 
-[Download the Business Insights and Recommendations PDF](Docs/Business_Insights_Recommendations_Report.pdf) · [View aggregate CSVs](Data)
+[Download the Business Insights and Recommendations PDF](https://raw.githubusercontent.com/raghvendra-poojary/Telecom-Customer-Churn-Retention-Analysis/main/Docs/Business_Insights_Recommendations_Report.pdf) · [Read the findings in Markdown](Docs/Business_Insights_and_Recommendations.md)
 
 ## Project structure
 

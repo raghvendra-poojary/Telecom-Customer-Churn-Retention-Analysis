@@ -1,4 +1,0 @@
-contract,churned,joined,stayed,total_customers,snapshot_churn_pct,known_outcome_churn_pct
-Month-to-Month,1529,367,1390,3286,46.53,52.38
-One Year,156,24,1233,1413,11.04,11.23
-Two Year,47,20,1652,1719,2.73,2.77
