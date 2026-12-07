@@ -1,4 +1,11 @@
-# Data inputs
+# Data
+
+## Published aggregate CSVs
+
+- [Customer status summary](customer_status_summary.csv) lists customer counts by outcome.
+- [Churn by contract](churn_by_contract.csv) provides counts and rates by contract. The snapshot denominator includes all statuses. The known-outcome denominator includes stayed and churned customers.
+
+## Local analysis inputs
 
 | File | Role |
 | --- | --- |

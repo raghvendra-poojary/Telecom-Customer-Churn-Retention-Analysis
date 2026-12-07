@@ -54,6 +54,10 @@ The Summary page shows 27.0% after rounding the 26.99% snapshot churn rate to on
 | The model flags 38.3% of holdout records at the selected threshold | Evaluate the threshold at the team's actual outreach capacity | Queue size, recall, and precision |
 | Cancellation reasons suggest service and competitor questions | Compare stated reasons with operational records | Verified reasons and customer outcomes after intervention |
 
+## Business report
+
+[Download the Business Insights and Recommendations PDF](Docs/Business_Insights_Recommendations_Report.pdf) · [View aggregate CSVs](Data)
+
 ## Project structure
 
 | Folder | What you’ll find |
