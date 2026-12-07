@@ -78,4 +78,17 @@ The model was evaluated on historical records. The supplied snapshot has no futu
 
 ## Connect with me
 
-**Raghvendra Poojary** · [LinkedIn](https://www.linkedin.com/in/raghvendra-poojaryy/) · [GitHub](https://github.com/raghvendra-poojary) · [Email](mailto:raghu.poojary1102@gmail.com)
+Interested in discussing the analysis, methodology, or Data Analyst opportunities? You can reach me through the channels below.
+
+<!-- Replace the placeholders with your actual public profile URLs before publishing. -->
+**LinkedIn:** www.linkedin.com/in/raghvendra-poojaryy
+**GitHub:** https://github.com/raghvendra-poojary  
+**Email (optional):** raghu.poojary1102@gmail.com
+
+---
+
+<div align="center">
+
+*An end-to-end Data Analyst portfolio case study — built for transparent, reproducible, business-focused analysis.*
+
+</div>
