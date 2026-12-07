@@ -1,5 +1,7 @@
 # Power BI report
 
+[Download Churn_Analysis.pbix](Churn_Analysis.pbix) and open it in Power BI Desktop. The report includes the synthetic data model. Refreshing can require updating the connection to your local SQL Server instance.
+
 ## Report pages
 
 | Page | What it shows |

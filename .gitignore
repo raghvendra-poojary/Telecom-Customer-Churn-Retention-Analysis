@@ -3,3 +3,7 @@
 *.pbix
 .ipynb_checkpoints/
 __pycache__/
+!Data/Customer_Data.csv
+!Data/Customer_Retention_Priority.csv
+!Data/prod_Churn.xlsx
+!Power BI/Churn_Analysis.pbix

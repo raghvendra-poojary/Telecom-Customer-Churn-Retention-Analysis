@@ -14,6 +14,8 @@
 
 </div>
 
+> **Data source:** The customer records used in this portfolio case study are synthetic.
+
 ## Executive snapshot
 
 | **6,418** | **1,732** | **26.99%** | **81.6%** |
@@ -25,6 +27,8 @@
 A telecom retention team needs to know which customers are leaving, which segments warrant investigation, and whom to contact first in a retention pilot. This portfolio case study follows 6,418 customer records from SQL Server staging through Power BI reporting and Python analysis.
 
 ## Churn preview
+
+[Download the interactive Power BI report](Power%20BI/Churn_Analysis.pbix)
 
 ![Power BI churn dashboard Summary page](Assets/dashboard_overview.webp)
 
@@ -63,9 +67,9 @@ The Summary page shows 27.0% after rounding the 26.99% snapshot churn rate to on
 | Folder | What you’ll find |
 | --- | --- |
 | [Assets](Assets) | Cropped Power BI Summary dashboard screenshot |
-| [Data](Data) | Input files and placement instructions |
+| [Data](Data) | Original synthetic input, cleaned export, and retention priority output |
 | [Docs](Docs) | Business requirements and findings |
-| [Power BI](Power%20BI) | Report pages, transformations, and measures |
+| [Power BI](Power%20BI) | Interactive PBIX, report pages, transformations, and measures |
 | [Python](Python) | Churn analysis and model evaluation notebook |
 | [SQL](SQL) | Staging checks and production load scripts |
 
@@ -75,7 +79,7 @@ The Summary page shows 27.0% after rounding the 26.99% snapshot churn rate to on
 - [Power BI notes](Power%20BI/README.md) document the report pages, transformations and KPI logic.
 - [Jupyter notebook](Python/Telecom_Churn_Analysis.ipynb) contains the analysis and model evaluation. Install [dependencies](requirements.txt), place an authorized `prod_Churn.xlsx` (sheet `prod_Churn`) beside the notebook, then run all cells from that directory.
 
-The public case study contains aggregate findings and analysis code. The customer CSV, production workbook, PBIX with embedded data and ranked output are for authorized local use.
+The [Data folder](Data) includes the synthetic source CSV, production workbook, and original outreach ranking. The [Power BI report](Power%20BI/Churn_Analysis.pbix) includes its synthetic data model.
 
 The model was evaluated on historical records. The supplied snapshot has no future outcomes for joiners. No retention lift or loss avoided was measured.
 
